@@ -10,7 +10,7 @@ const Home: React.FC = () => {
       <div className="flex justify-center">
         <Image
           src="/hero.jpg"
-          alt="Homepage Image"
+          alt="Hero Image"
           width={600}
           height={400}
           className="rounded-lg shadow-lg"
